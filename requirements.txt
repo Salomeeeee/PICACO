@@ -1,0 +1,14 @@
+torch == 2.1.2
+transformers == 4.48.0
+openai
+random
+tqdm
+numpy
+scikit-learn
+jsonlines
+time
+rouge
+threading
+python-box
+google
+einops
